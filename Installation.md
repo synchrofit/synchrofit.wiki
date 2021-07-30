@@ -1,4 +1,3 @@
-## Installation
 ```synchrofit``` is built and tested on python 3.8.5.<br /> 
 
 To obtain this code you can either download the repository, or, clone with git using<br /> 
