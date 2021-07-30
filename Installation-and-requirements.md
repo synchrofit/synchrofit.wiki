@@ -1,6 +1,6 @@
-### Installing `synchrofit`
-
 ```synchrofit``` is built and tested on python 3.8.5.<br /> 
+
+### Installing `synchrofit`
 
 To obtain this code you can either download the repository, or, clone with git using<br /> 
 `git clone https://github.com/synchrofit/synchrofit.git`<br /> 
