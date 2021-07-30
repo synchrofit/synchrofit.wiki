@@ -1,3 +1,5 @@
+This section provides a brief summary of the underlying theory
+
 The `synchrofit` package offers the standard and Tribble forms of **three** synchrotron spectrum models. A brief qualitative description of each model is provided below. <br /> 
 
 ### The KP and JP models
