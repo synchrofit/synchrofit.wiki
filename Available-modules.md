@@ -1,5 +1,6 @@
-## Functions ##
 In short, `synchrofit` fits any of the models described in [Theory](#theory) to a multi-frequency radio spectrum. This is carried out in a number of functions, which are described below.<br />
+
+`synchrofit` offers 
 
 ### spectral_fitter
 Model fitting is performed by the `spectral_fitter` function, which uses an adaptive maximum likelihood algorithm to fit the observed radio spectrum; the adaptive mesh is customisable for either optimal precision or computational efficiency. In this way, the spectral index, break frequency and remnant fraction are estimated. Uncertainties on each parameter are quantified by taking the standard deviation of its marginal distribution. `spectral_fitter` is setup as follows:
