@@ -13,3 +13,8 @@ or <br />
 Note, `pip` and `pip3` can be used interchangeably.
 
 ### `synchrofit` requirements
+Dependencies are installed automatically, but are listed below:
+1. `numpy`
+2. `scipy`
+3. `matplotlib`
+4. `numba`
