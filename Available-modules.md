@@ -1,4 +1,4 @@
-% In short, `synchrofit` fits any of the models described in [Theory](#theory) to a multi-frequency radio spectrum. This is carried out in a number of functions, which are described below.<br />
+# In short, `synchrofit` fits any of the models described in [Theory](#theory) to a multi-frequency radio spectrum. This is carried out in a number of functions, which are described below.<br />
 
 `synchrofit` offers a variety of modules that will: perform the spectral fitting, develop spectral models based on these fits, calculate spectral ages, as well as provide handy functions to visualise the results. 
 
