@@ -1,4 +1,4 @@
-This section provides a brief summary of the underlying theory
+This section provides a brief introduction to the spectral models offered by synchrofit.
 
 The `synchrofit` package offers the standard and Tribble forms of **three** synchrotron spectrum models. A brief qualitative description of each model is provided below. <br /> 
 
